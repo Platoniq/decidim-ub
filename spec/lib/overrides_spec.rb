@@ -13,7 +13,7 @@ checksums = [
       "/app/views/layouts/decidim/footer/_mini.html.erb" => "c67cc97db27cdcf926f60682e399f688",
       "/app/views/decidim/account/show.html.erb" => "1c230c5c6bc02e0bb22e1ea92b0da96c",
       # lib
-      "/lib/decidim/amendable.rb" => "51b3c86026f806b444b604fd1881a00e",
+      "/lib/decidim/amendable.rb" => "033341cd506a91824cef9234f5fbc298",
       # models
       "/app/models/decidim/amendment.rb" => "3c8133bb6800312aab3f06c46eceaeb6",
       # commands

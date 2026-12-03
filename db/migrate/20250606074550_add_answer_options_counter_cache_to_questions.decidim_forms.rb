@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 # This migration comes from decidim_forms (originally 20240402092039)
-# This file has been modified by `decidim upgrade:migrations` task on 2026-12-03 08:14:09 UTC
+# This file has been modified by `decidim upgrade:migrations` task on 2026-11-29 20:06:47 UTC
 class AddAnswerOptionsCounterCacheToQuestions < ActiveRecord::Migration[6.1]
   class Question < ApplicationRecord
     self.table_name = "decidim_forms_questions"

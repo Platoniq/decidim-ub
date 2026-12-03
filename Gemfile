@@ -4,7 +4,7 @@ source "https://rubygems.org"
 
 ruby RUBY_VERSION
 
-DECIDIM_VERSION = "0.31.9"
+DECIDIM_VERSION = "0.32.3"
 
 gem "decidim", DECIDIM_VERSION
 # gem "decidim-conferences", DECIDIM_VERSION
@@ -13,9 +13,11 @@ gem "decidim", DECIDIM_VERSION
 # gem "decidim-initiatives", DECIDIM_VERSION
 gem "decidim-templates", DECIDIM_VERSION
 
-gem "decidim-decidim_awesome", git: "https://github.com/decidim-ice/decidim-module-decidim_awesome", branch: "release/0.31-stable"
-gem "decidim-term_customizer", git: "https://github.com/openpoke/decidim-module-term_customizer.git", branch: "release/0.31-stable"
-gem "decidim-ub", git: "https://github.com/Platoniq/decidim-module-ub", branch: "release/0.31-stable"
+# no release/0.32-stable yet: main is the 0.32 line (0.15.x, not on RubyGems yet)
+gem "decidim-decidim_awesome", git: "https://github.com/decidim-ice/decidim-module-decidim_awesome", branch: "main"
+# no release/0.32-stable: main is the 0.32 line (release/0.31-stable is 0.31)
+gem "decidim-term_customizer", git: "https://github.com/openpoke/decidim-module-term_customizer.git", branch: "main"
+gem "decidim-ub", git: "https://github.com/Platoniq/decidim-module-ub", branch: "release/0.32-stable"
 
 gem "bootsnap", "~> 1.3"
 

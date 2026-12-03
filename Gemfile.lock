@@ -1,20 +1,20 @@
 GIT
   remote: https://github.com/Platoniq/decidim-module-ub
-  revision: dabe912a06a20a43770ae76696d2cfa8fb00a2e5
-  branch: deps/decidim-0.32
+  revision: edad80cd7351f625542f47453901fbb8494ce9a6
+  branch: release/0.32-stable
   specs:
     decidim-ub (0.5.0)
       decidim-core (>= 0.32.0, < 0.33.0)
 
 GIT
   remote: https://github.com/decidim-ice/decidim-module-decidim_awesome
-  revision: b54294b7f4f991886dc75f8f94bb558105b768b8
-  ref: b54294b
+  revision: 84a4f38507aabddacb06d9a7f5a2699fcea8da9c
+  branch: main
   specs:
-    decidim-decidim_awesome (0.15.1)
+    decidim-decidim_awesome (0.15.2)
       active_hashcash (~> 0.4.0)
-      decidim-admin (>= 0.32, < 0.33)
-      decidim-core (>= 0.32, < 0.33)
+      decidim-admin (>= 0.32.2, < 0.33)
+      decidim-core (>= 0.32.2, < 0.33)
       deface (>= 1.5)
       sassc (~> 2.3)
 

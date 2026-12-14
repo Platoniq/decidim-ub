@@ -54,8 +54,8 @@ end
 group :production do
   gem "appsignal"
   gem "aws-sdk-s3", require: false
+  gem "connection_pool", "< 3"
   gem "figaro", "~> 1.2"
   gem "passenger"
   gem "sidekiq"
-  gem "connection_pool", "< 3"
 end

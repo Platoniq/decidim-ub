@@ -57,4 +57,8 @@ group :production do
   gem "figaro", "~> 1.2"
   gem "passenger"
   gem "sidekiq"
+  # Sidekiq 7.3 calls ConnectionPool::TimedStack#pop with a positional timeout;
+  # connection_pool 3 only takes `timeout:`, so the scheduler thread dies at
+  # start and delayed jobs and retries never run. Sidekiq >= 8.0.9 supports 3.0.
+  gem "connection_pool", "< 3"
 end

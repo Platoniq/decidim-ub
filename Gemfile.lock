@@ -224,7 +224,7 @@ GEM
     commonmarker (2.10.1-x86_64-linux)
     commonmarker (2.10.1-x86_64-linux-musl)
     concurrent-ruby (1.3.8)
-    connection_pool (3.0.2)
+    connection_pool (2.5.5)
     crack (1.0.1)
       bigdecimal
       rexml
@@ -1148,6 +1148,7 @@ DEPENDENCIES
   capistrano-rails-console
   capistrano-rbenv
   capistrano-sidekiq
+  connection_pool (< 3)
   decidim (= 0.32.3)
   decidim-decidim_awesome!
   decidim-dev (= 0.32.3)
